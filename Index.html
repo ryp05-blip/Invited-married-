@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Klik Ini Sebelum Terlambat</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      transition: all 0.5s;
+    }
+  </style>
+</head>
+<body>
+
+<h2>⚠️ PEMBERITAHUAN PENTING</h2>
+<p>Mohon tunggu sebentar...</p>
+
+<script>
+  setTimeout(() => {
+    document.body.innerHTML = `
+      <h2>🔍 Sedang Memeriksa Data...</h2>
+      <p>Jangan tutup halaman ini</p>
+    `;
+  }, 2000);
+
+  setTimeout(() => {
+    document.body.innerHTML = `
+      <h2>⚠️ HASIL DITEMUKAN</h2>
+      <p>Kami menemukan sesuatu tentang Anda...</p>
+    `;
+  }, 5000);
+
+  setTimeout(() => {
+    document.body.innerHTML = `
+      <h2>😐 HASIL AKHIR</h2>
+      <p>Ternyata selama ini...</p>
+      <p>ANDA ADALAH...</p>
+    `;
+  }, 8000);
+
+  setTimeout(() => {
+    document.body.style.backgroundColor = "white";
+    document.body.style.color = "black";
+    document.body.innerHTML = `
+      <h1> CEO </h1>
+      <p>Ngapain di klik longor 😭</p>
+      <p>Siapa tau tadi link sabotase 😈</p>
+      <br>
+      <p><b> WKWKWKWK 😜</b></p>
+      <br>
+      <p>— by Arif 🔥</p>
+    `;
+  }, 11000);
+</script>
+
+</body>
+</html>
